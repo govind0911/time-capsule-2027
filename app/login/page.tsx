@@ -10,8 +10,8 @@ export default async function Login({ searchParams }: { searchParams: Promise<{ 
   const next = safeNext(query.next);
   if (await getUser()) redirect(next);
   return (
-    <main className="mx-auto flex max-w-md flex-col items-center gap-6 px-5 py-16 text-center">
-      <section className="paper w-full -rotate-1 p-8">
+    <main className="mx-auto flex min-h-[75svh] w-full max-w-md flex-col items-center justify-center gap-6 px-4 py-8 text-center sm:px-5 sm:py-16">
+      <section className="paper w-full p-5 sm:-rotate-1 sm:p-8">
         <h1 className="font-head text-4xl font-semibold">Open your memory box</h1>
         <p className="my-4">Sign in so your capsule stays yours. No new password.</p>
         {query.error && (
