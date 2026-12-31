@@ -2,7 +2,7 @@ import { requireAdmin } from "../../../lib/auth/admin";
 
 function csvCell(value: unknown) {
   let text = String(value ?? "");
-  if (/^[=+@\\-\\t\\r]/.test(text)) text = "'" + text;
+  if (/^[=+@-]/.test(text) || text.startsWith("\t") || text.startsWith("\r")) text = "'" + text;
   return '"' + text.replace(/"/g, '""') + '"';
 }
 
@@ -25,7 +25,7 @@ export async function GET() {
     ["email", "name", "joined_at"].map(csvCell).join(","),
     ...rows.map((row) => [row.email, row.full_name, row.created_at].map(csvCell).join(",")),
   ];
-  return new Response("\\uFEFF" + lines.join("\\r\\n"), {
+  return new Response("\uFEFF" + lines.join("\r\n"), {
     headers: {
       "Content-Type": "text/csv; charset=utf-8",
       "Content-Disposition": 'attachment; filename="time-capsule-contacts.csv"',
