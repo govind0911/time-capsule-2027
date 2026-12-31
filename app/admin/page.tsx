@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Link from "next/link";
 import { revalidatePath } from "next/cache";
 import SubmitButton from "../../components/ui/SubmitButton";
 import { requireAdmin } from "../../lib/auth/admin";
