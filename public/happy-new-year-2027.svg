@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+<title id="title">Happy New Year 2027 anime sticker</title><desc id="desc">A cheerful anime-inspired girl waving beside a Happy New Year 2027 greeting.</desc>
+<defs><linearGradient id="hair" x2="1" y2="1"><stop stop-color="#65433d"/><stop offset="1" stop-color="#34252c"/></linearGradient><linearGradient id="coat" x2="0" y2="1"><stop stop-color="#fff2df"/><stop offset="1" stop-color="#e9c8ad"/></linearGradient></defs>
+<g stroke="#49352e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#fff6ea" d="M20 55q30-35 60 0q-30 35-60 0M335 72q30-35 60 0q-30 35-60 0" stroke="#b58a45"/>
+<path fill="#d98f82" d="M35 350q-20-35 10-45l25 25-5 35zM365 345q25-30 0-45l-25 28 5 35z"/>
+<path fill="url(#coat)" d="M125 250q-55 28-60 130h210q-8-100-62-130z"/>
+<path fill="#b96552" d="M155 250l35 48 35-48 18 130H140z"/>
+<path fill="#fff6ea" d="M165 270l25 28 25-28 10 110h-70z"/>
+<path fill="#b96552" d="M150 235q40 35 80 0l-8 48q-35 25-64 0z"/>
+<path fill="#f0c6a8" d="M155 170q-5 75 35 82 45-5 40-82z"/>
+<path fill="url(#hair)" d="M125 178q-28-85 40-115 85-30 105 55 12 62-28 105l-5-65q-25 35-65 30-25-2-40-25l-10 55q-20-18-22-40z"/>
+<path fill="#f0c6a8" d="M130 175q-25-10-20 18 5 22 22 12M225 175q25-10 20 18-5 22-22 12z" />
+<path fill="#fff" d="M145 178q18-18 35 0-15 24-35 0M195 178q18-18 35 0-15 24-35 0z" stroke="none"/>
+<ellipse cx="163" cy="180" rx="6" ry="10" fill="#49352e" stroke="none"/><ellipse cx="213" cy="180" rx="6" ry="10" fill="#49352e" stroke="none"/>
+<path fill="none" d="M178 214q12 12 25 0M130 198q12 12 23 2M220 200q12 10 20-2"/>
+<path fill="#d98f82" d="M125 125q-35-15-20-55 35 25 50 0 15 28-30 55zM235 120q35-20 25-55-35 28-50 2-10 35 25 53z"/>
+<path fill="#f0c6a8" d="M260 275q35-45 50-80 12-25 25-12 10 10-5 35l-25 55q-15 28-45 25z"/>
+<path fill="#f0c6a8" d="M70 315q-20-25-10-42 8-12 18 2l8 10q-5-28 8-28 14 0 12 25 10-22 20-12 10 12-5 40l-18 20z"/>
+<path fill="#b58a45" d="M295 115l10-25 10 25 25 10-25 10-10 25-10-25-25-10z" stroke="none"/>
+<path fill="#b58a45" d="M80 90l7-17 7 17 17 7-17 7-7 17-7-17-17-7z" stroke="none"/>
+</g>
+<rect x="45" y="385" width="330" height="44" rx="20" fill="#fff6ea" stroke="#b58a45" stroke-width="3"/>
+<text x="210" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="25" font-weight="bold" fill="#b96552">HAPPY NEW YEAR 2027</text>
+</svg>
