@@ -4,6 +4,7 @@ import { signOut } from "../lib/auth/actions";
 import { getUser } from "../lib/supabase/server";
 import Tin from "../components/capsule/Tin";
 import Countdown from "../components/scrapbook/Countdown";
+import Image from "next/image";
 
 const desk = [
   ["✉️", "write a letter", "Tell future you who you are today."],
@@ -58,7 +59,10 @@ export default async function Home() {
           </ul>
           <p className="paper mt-6 p-4">Then close the lid. Your capsule arrives by email on 31 December 2027.</p>
         </section>
-        <p className="font-hand text-2xl">Today is a memory. Send it to tomorrow.</p>
+        <footer className="paper flex w-full flex-col items-center gap-2 p-5 sm:p-7">
+          <p className="font-hand text-2xl">Here’s to the memories we haven’t made yet ✨</p>
+          <Image src="/happy-new-year-2027.svg" alt="Anime-style New Year greeting: Happy New Year 2027" width={300} height={315} className="w-56 max-w-full animate-[sticker-bob_4s_ease-in-out_infinite] sm:w-64" />
+        </footer>
       </div>
     </main>
   );
