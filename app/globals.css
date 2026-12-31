@@ -121,3 +121,23 @@ a,button{touch-action:manipulation}
 @media(max-width:380px){
   .tin{width:min(320px,calc(100vw - 40px))}
 }
+
+/* Playful motion and mobile polish */
+@keyframes record-spin{to{transform:rotate(360deg)}}
+.record{transition:transform .25s ease}
+.record-spinning{animation:record-spin 3.2s linear infinite}
+.record-spinning img{animation:record-spin 3.2s linear infinite reverse}
+@keyframes sticker-bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+@keyframes sparkle-pop{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
+.tin{transform-origin:center;transition:filter .25s ease}
+.tin:hover{filter:saturate(1.08)}
+.keepsake{will-change:transform}
+@media(max-width:640px){
+  .plank{padding-left:1rem;padding-right:1rem;font-size:1.25rem}
+  .plank form{width:100%;justify-content:flex-start;flex-wrap:wrap}
+  .plank form a{max-width:60vw}
+  .record{width:min(11rem,62vw)}
+}
+@media(prefers-reduced-motion:reduce){
+  .record-spinning,.record-spinning img{animation:none!important}
+}
