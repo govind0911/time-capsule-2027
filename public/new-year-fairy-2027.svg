@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+<title id="title">New Year fairy</title><desc id="desc">A cheerful anime-inspired fairy with sparkling wings, waving to welcome 2027.</desc>
+<defs>
+<linearGradient id="hair" x2="1" y2="1"><stop stop-color="#8b5b70"/><stop offset="1" stop-color="#49352e"/></linearGradient>
+<linearGradient id="wing" x2="1" y2="1"><stop stop-color="#fff6ea" stop-opacity=".95"/><stop offset="1" stop-color="#d8b7e8" stop-opacity=".65"/></linearGradient>
+<linearGradient id="dress" x2="0" y2="1"><stop stop-color="#f8d9e7"/><stop offset="1" stop-color="#c8a5d9"/></linearGradient>
+</defs>
+<g stroke="#49352e" stroke-width="4" stroke-linejoin="round">
+<path d="M150 190Q35 55 65 185q20 65 110 45M270 190Q385 55 355 185q-20 65-110 45" fill="url(#wing)" stroke="#b58aaf"/>
+<path d="M155 210Q65 130 100 100q55-25 90 100M265 210q90-80 55-110-55-25-90 100" fill="url(#wing)" stroke="#b58aaf"/>
+<path d="M160 245q-60 35-70 135h240q-10-100-70-135z" fill="url(#dress)"/>
+<path d="M175 245l35 45 35-45 12 135h-94z" fill="#fff6ea"/>
+<path d="M175 185q-4 65 35 75 40-10 35-75z" fill="#f0c6a8"/>
+<path d="M145 180q-25-90 55-115 85 0 80 105l-12 65-25-55q-35 35-78 8l-20 50z" fill="url(#hair)"/>
+<path d="M155 185q-22-12-20 12 5 22 22 12M265 185q22-12 20 12-5 22-22 12" fill="#f0c6a8"/>
+<path d="M165 185q17-17 32 0-15 23-32 0M223 185q17-17 32 0-15 23-32 0" fill="#fff" stroke="none"/>
+<ellipse cx="181" cy="185" rx="5" ry="9" fill="#49352e" stroke="none"/><ellipse cx="239" cy="185" rx="5" ry="9" fill="#49352e" stroke="none"/>
+<path d="M198 215q12 12 25 0" fill="none"/>
+<path d="M205 115l5-35 12 35 35 12-35 12-12 35-5-35-35-12z" fill="#e8c46b"/>
+<path d="M135 130q-35-15-20-55 35 25 50 0 15 28-30 55zM275 130q35-15 20-55-35 25-50 0-15 28 30 55z" fill="#d98f82"/>
+<path d="M145 270q-35-38-45-20-10 15 20 45l35 15M275 270q35-38 45-20 10 15-20 45l-35 15" fill="#f0c6a8"/>
+</g>
+<g fill="#b58a45">
+<path d="M55 60l7-18 7 18 18 7-18 7-7 18-7-18-18-7z"/>
+<path d="M340 45l6-15 6 15 15 6-15 6-6 15-6-15-15-6z"/>
+<circle cx="80" cy="270" r="5"/><circle cx="340" cy="280" r="5"/><circle cx="315" cy="95" r="4"/>
+</g>
+</svg>
