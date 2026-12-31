@@ -13,6 +13,7 @@ export default function MusicPicker({ userId, capsuleId, initial }: { userId: st
   const [capsule, setCapsule] = useState(capsuleId);
   const [busy, setBusy] = useState("");
   const [message, setMessage] = useState("");
+  const [spinning, setSpinning] = useState(false);
 
   async function search(e: React.FormEvent) {
     e.preventDefault();
@@ -81,11 +82,12 @@ export default function MusicPicker({ userId, capsuleId, initial }: { userId: st
         </section>
       )}
       {picked && (
-        <section className="paper flex flex-col gap-3 p-4">
-          <div className="record"><img src={picked.artwork} alt="" /></div>
-          <iframe key={picked.id} title={picked.title} className="aspect-video min-h-[200px] w-full" src={`https://www.youtube-nocookie.com/embed/${picked.id}`} referrerPolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowFullScreen />
-          <h2 className="font-head text-2xl font-semibold">{picked.title}</h2>
-          <p>{picked.artist} on YouTube</p>
+        <section className="paper flex min-w-0 flex-col items-center gap-3 p-4 sm:p-6">
+          <div className={`record ${spinning ? "record-spinning" : ""}`}><img src={picked.artwork} alt="" /></div>
+          <button type="button" className="btn btn-alt mx-auto w-full max-w-xs" onClick={() => setSpinning((value) => !value)}>{spinning ? "Pause the vinyl ✦" : "Play & spin the vinyl ▶"}</button>
+          <iframe key={picked.id} title={picked.title} className="aspect-video min-h-[190px] w-full max-w-full overflow-hidden rounded-lg" src={`https://www.youtube-nocookie.com/embed/${picked.id}${spinning ? "?autoplay=1" : ""}`} referrerPolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture" allowFullScreen />
+          <h2 className="w-full break-words text-center font-head text-2xl font-semibold">{picked.title}</h2>
+          <p className="text-center">{picked.artist} on YouTube</p>
           {picked.id !== savedId && <button className="btn" disabled={Boolean(busy)} onClick={() => save(picked)}>Put it in the tin</button>}
           {savedId && <button className="btn btn-alt" disabled={Boolean(busy)} onClick={remove}>Remove saved song</button>}
         </section>
