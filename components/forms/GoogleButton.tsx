@@ -24,7 +24,7 @@ export default function GoogleButton({ next }: { next: string }) {
   }
   return (
     <>
-      <button className="btn" onClick={signIn} disabled={busy}>{busy ? "Opening Google…" : "Continue with Google"}</button>
+      <button className="btn w-full min-h-14 text-lg shadow-lg" onClick={signIn} disabled={busy}>{busy ? "Opening Google…" : "Continue with Google"}</button>
       {error && <p role="alert" className="mt-3 text-clay">{error}</p>}
     </>
   );
