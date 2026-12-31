@@ -126,7 +126,8 @@ a,button{touch-action:manipulation}
 @keyframes record-spin{to{transform:rotate(360deg)}}
 .record{transition:transform .25s ease}
 .record-spinning{animation:record-spin 3.2s linear infinite}
-.record-spinning img{animation:record-spin 3.2s linear infinite reverse}
+/* Keep the artwork attached to the record so the thumbnail spins with the vinyl. */
+.record-spinning img{animation:none}
 @keyframes sticker-bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
 @keyframes sparkle-pop{0%,100%{opacity:.45;transform:scale(.9)}50%{opacity:1;transform:scale(1.08)}}
 .tin{transform-origin:center;transition:filter .25s ease}
