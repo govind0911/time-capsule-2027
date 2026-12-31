@@ -22,7 +22,6 @@ export default async function Home() {
         {user ? (
           <form action={signOut} className="flex items-center gap-3 font-body text-sm font-normal not-italic">
             <Link href="/dashboard" className="paper max-w-44 truncate px-3 py-1">{user.user_metadata.full_name ?? user.email}</Link>
-            <Link href="/admin" className="paper px-3 py-1 underline">Admin</Link>
             <SubmitButton busy="Logging out…" className="paper px-3 py-1 underline">Log out</SubmitButton>
           </form>
         ) : (
