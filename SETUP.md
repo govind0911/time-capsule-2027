@@ -2,7 +2,7 @@
 
 ## 1. Supabase
 1. Create a project at supabase.com/dashboard.
-2. SQL Editor: run `database/schema.sql`, then `database/rls-policies.sql`, once each, then `database/002_editor.sql`, then `database/003_photos.sql` (creates the private `capsule-photos` bucket and its policies).
+2. SQL Editor: for a brand-new Supabase project, open `database/000_full_setup.sql` from this repository, paste the entire file into one new Supabase SQL query, and run it once. It creates the full schema, RLS policies, editor/photo/music/sealing/delivery database objects and the private `capsule-photos` bucket. Do not run it again after success. The individual SQL files remain available for staged setups.
 3. Copy `.env.example` to `.env.local`. Fill in the Project URL (Connect button) and the publishable key (Settings → API Keys). Never put a secret key in a `NEXT_PUBLIC_` variable.
 
 ## 2. Google OAuth
