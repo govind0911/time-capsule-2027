@@ -36,14 +36,13 @@ export default async function Home() {
         </section>
         <Tin />
         <Countdown />
-        <div className="flex flex-wrap justify-center gap-4">
+        <div className="flex w-full flex-col items-center justify-center gap-4">
           {user ? (
-            <Link href="/create" className="btn">Create your time capsule</Link>
+            <Link href="/create" className="btn w-full max-w-sm min-h-16 text-xl font-semibold shadow-lg">Create your time capsule</Link>
           ) : (
-            <button className="btn" disabled>Create your time capsule</button>
+            <Link href="/login" className="btn w-full max-w-sm min-h-16 text-xl font-semibold shadow-lg">✦ Sign in with Google ✦</Link>
           )}
           <a href="#how" className="btn btn-alt">How it works</a>
-          {!user && <p className="paper w-full p-2 text-sm"><Link href="/login" className="underline">Sign in with Google</Link> to start your capsule.</p>}
         </div>
         <p className="paper rotate-1 px-6 py-5 font-hand text-2xl">2026 had its struggles, its lessons and its small, good days. Keep them. Then walk into 2027 hoping for more.</p>
         <section id="how" className="w-full">
